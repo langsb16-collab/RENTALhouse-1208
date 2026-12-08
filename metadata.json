@@ -1,0 +1,6 @@
+{
+  "name": "MOA AI Property Management",
+  "description": "Enterprise AI rental housing management platform with AI OCR contract analysis, rent collection & allocation, LLM RAG complaint agent, 234-district explorer, and multilingual real-time support.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
